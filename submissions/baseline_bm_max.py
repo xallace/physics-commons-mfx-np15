@@ -42,7 +42,7 @@ def _extract_planes(eps_list, gam_list, meta):
 
 def predict_alloy(alloy_meta, cal_records, test_paths):
     cal_p = [_extract_planes(r["eps"], r["gam"], alloy_meta) for r in cal_records]
-    y_cal = np.array([r["log10_nf"] for r in cal_records], dtype=np.float64)
+    y_cal = np.array([r.get("log10_nb", r.get("log10_nf")) for r in cal_records], dtype=np.float64)
 
     def fit_sse(S):
         d = np.array([float(np.max(ga + S * ena)) for ga, ena in cal_p], dtype=np.float64)

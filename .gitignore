@@ -1,4 +1,7 @@
 ﻿__pycache__/
 *.pyc
 .DS_Store
-
+data/_upstream_mc_adxk.zip
+data/*_labels_*.json.gz
+*_labels_*.json.gz
+_private/

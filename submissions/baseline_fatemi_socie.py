@@ -122,7 +122,7 @@ def _extract_fs_pair(eps_list, gam_list, meta):
 
 def predict_alloy(alloy_meta, cal_records, test_paths):
     cal_pairs = [_extract_fs_pair(r["eps"], r["gam"], alloy_meta) for r in cal_records]
-    y_cal = np.array([r["log10_nf"] for r in cal_records], dtype=np.float64)
+    y_cal = np.array([r.get("log10_nb", r.get("log10_nf")) for r in cal_records], dtype=np.float64)
 
     def fit_sse(k):
         d = np.array([g * (1.0 + k * sn) for g, sn in cal_pairs], dtype=np.float64)

@@ -1,0 +1,137 @@
+{
+  "all_gates_pass": true,
+  "all_invariance_pass": true,
+  "benchmark_id": "MFX-NP-15-v2",
+  "elapsed_s": 16.562,
+  "gates": {
+    "full_sign_inversion_pass": true,
+    "property_smoothness_pass": true,
+    "proportional_gate_pass": true,
+    "shear_sign_flip_pass": true,
+    "time_reversal_pass": true,
+    "time_shift_pass": true
+  },
+  "inputs_sha256": "91f03172089c1b6ff4c78b0ea1d0f68f6ada107befaab8c049224475cd007eba",
+  "invariance_max_delta": {
+    "full_sign_inversion": 0.0,
+    "property_smoothness": 0.0,
+    "shear_sign_flip": 0.0,
+    "time_reversal": 0.0,
+    "time_shift": 0.0
+  },
+  "isolated_worker": true,
+  "labels_sha256": "c1ff6b4bca873783444ea7261842db7563f47333c62feff37d42b01d018915e3",
+  "life_unit": "log10(N_b) [blocks to failure]",
+  "metrics": {
+    "NP": {
+      "bias": 0.3019854122242991,
+      "f2": 0.3925233644859813,
+      "f3": 0.6822429906542056,
+      "mae": 0.3900638988224299,
+      "n": 107,
+      "rmse": 0.458002849459828
+    },
+    "NP_async": {
+      "bias": 0.4067481186888889,
+      "f2": 0.37777777777777777,
+      "f3": 0.6444444444444445,
+      "mae": 0.4123858751777777,
+      "n": 45,
+      "rmse": 0.47187793806200645
+    },
+    "NP_block_va": {
+      "bias": null,
+      "f2": null,
+      "f3": null,
+      "mae": null,
+      "n": 0,
+      "rmse": null
+    },
+    "NP_macro_rmse": 0.43090762819664413,
+    "NP_sync": {
+      "bias": 0.225947963983871,
+      "f2": 0.4032258064516129,
+      "f3": 0.7096774193548387,
+      "mae": 0.37386246437096776,
+      "n": 62,
+      "rmse": 0.4476629601066747
+    },
+    "P": {
+      "bias": -0.053604691755555496,
+      "f2": 0.8222222222222222,
+      "f3": 0.9555555555555556,
+      "mae": 0.17113946331111107,
+      "n": 45,
+      "rmse": 0.23101712737355018
+    },
+    "worst_alloy": "AISI 316L",
+    "worst_alloy_np_rmse": 0.7234586526997934
+  },
+  "milestones_met": {
+    "A_first_contribution": false,
+    "B_strong_progress": false,
+    "C_proportional_parity": false
+  },
+  "per_alloy_np": {
+    "1045HR": {
+      "bias": 0.20971454662500016,
+      "f2": 0.0,
+      "f3": 1.0,
+      "mae": 0.39598868162500006,
+      "n": 8,
+      "rmse": 0.39817186918851205
+    },
+    "AISI 316L": {
+      "bias": 0.6507460342,
+      "f2": 0.1,
+      "f3": 0.4,
+      "mae": 0.6507460342,
+      "n": 10,
+      "rmse": 0.7234586526997934
+    },
+    "AZ31B": {
+      "bias": -0.22690461960000005,
+      "f2": 0.7,
+      "f3": 0.8,
+      "mae": 0.24296071800000005,
+      "n": 10,
+      "rmse": 0.31543100445082983
+    },
+    "CuZn37": {
+      "bias": 0.40368212174999996,
+      "f2": 0.3125,
+      "f3": 0.5,
+      "mae": 0.40976345862499997,
+      "n": 16,
+      "rmse": 0.45900368628144583
+    },
+    "E355": {
+      "bias": 0.42623220325641015,
+      "f2": 0.358974358974359,
+      "f3": 0.6923076923076923,
+      "mae": 0.42623220325641015,
+      "n": 39,
+      "rmse": 0.4807595949311084
+    },
+    "HRB335": {
+      "bias": 0.3109625553333333,
+      "f2": 0.5,
+      "f3": 0.5833333333333334,
+      "mae": 0.3239956929999999,
+      "n": 12,
+      "rmse": 0.3870993994630864
+    },
+    "TC4": {
+      "bias": -0.0347676625,
+      "f2": 0.75,
+      "f3": 0.9166666666666666,
+      "mae": 0.21372005150000006,
+      "n": 12,
+      "rmse": 0.252429190361733
+    }
+  },
+  "scored": true,
+  "solver_file": "baseline_shang_wang.py",
+  "solver_sha256": "dd65917db70c2108d5133eb6e4ba5d2ac4f28c8de0382a255be6022bdb263e51",
+  "split": "holdout"
+}

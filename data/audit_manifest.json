@@ -11,9 +11,14 @@
         "U": 5
       },
       "crystal_class": "BCC_carbon_steel",
-      "n_np_async": 0,
-      "n_np_sync": 8,
-      "nu": 0.29
+      "nu": 0.29,
+      "partition": "holdout",
+      "program_counts": {
+        "NP_sync": 8,
+        "P": 11,
+        "T": 4,
+        "U": 5
+      }
     },
     "45mild": {
       "E_GPa": 206.0,
@@ -26,9 +31,14 @@
         "U": 3
       },
       "crystal_class": "BCC_carbon_steel",
-      "n_np_async": 0,
-      "n_np_sync": 14,
-      "nu": 0.3
+      "nu": 0.3,
+      "partition": "dev",
+      "program_counts": {
+        "NP_sync": 14,
+        "P": 2,
+        "T": 2,
+        "U": 3
+      }
     },
     "AISI 316L": {
       "E_GPa": 193.0,
@@ -41,9 +51,14 @@
         "U": 5
       },
       "crystal_class": "FCC_austenitic_steel",
-      "n_np_async": 0,
-      "n_np_sync": 10,
-      "nu": 0.3
+      "nu": 0.3,
+      "partition": "holdout",
+      "program_counts": {
+        "NP_sync": 10,
+        "P": 5,
+        "T": 5,
+        "U": 5
+      }
     },
     "AZ31B": {
       "E_GPa": 44.8,
@@ -56,9 +71,14 @@
         "U": 9
       },
       "crystal_class": "HCP_magnesium",
-      "n_np_async": 0,
-      "n_np_sync": 10,
-      "nu": 0.325443787
+      "nu": 0.325443787,
+      "partition": "holdout",
+      "program_counts": {
+        "NP_sync": 10,
+        "P": 8,
+        "T": 9,
+        "U": 9
+      }
     },
     "AZ61A": {
       "E_GPa": 43.3,
@@ -71,39 +91,56 @@
         "U": 12
       },
       "crystal_class": "HCP_magnesium",
-      "n_np_async": 0,
-      "n_np_sync": 9,
-      "nu": 0.320121951
+      "nu": 0.320121951,
+      "partition": "dev",
+      "program_counts": {
+        "NP_sync": 9,
+        "P": 13,
+        "T": 13,
+        "U": 12
+      }
     },
     "CuZn37": {
       "E_GPa": 132.0,
       "TS_MPa": 366.0,
       "YS_MPa": 138.0,
       "counts": {
-        "NP": 27,
-        "P": 10,
+        "NP": 16,
+        "P": 9,
         "T": 7,
         "U": 6
       },
       "crystal_class": "FCC_brass",
-      "n_np_async": 18,
-      "n_np_sync": 9,
-      "nu": 0.33
+      "nu": 0.33,
+      "partition": "holdout",
+      "program_counts": {
+        "NP_async": 9,
+        "NP_sync": 7,
+        "P": 9,
+        "T": 7,
+        "U": 6
+      }
     },
     "E235": {
       "E_GPa": 196.4,
       "TS_MPa": 375.4,
       "YS_MPa": 247.8,
       "counts": {
-        "NP": 35,
+        "NP": 34,
         "P": 6,
         "T": 7,
         "U": 7
       },
       "crystal_class": "BCC_structural_steel",
-      "n_np_async": 28,
-      "n_np_sync": 7,
-      "nu": 0.3
+      "nu": 0.3,
+      "partition": "dev",
+      "program_counts": {
+        "NP_async": 27,
+        "NP_sync": 7,
+        "P": 6,
+        "T": 7,
+        "U": 7
+      }
     },
     "E355": {
       "E_GPa": 208.6,
@@ -116,68 +153,97 @@
         "U": 7
       },
       "crystal_class": "BCC_structural_steel",
-      "n_np_async": 32,
-      "n_np_sync": 7,
-      "nu": 0.29
+      "nu": 0.29,
+      "partition": "holdout",
+      "program_counts": {
+        "NP_async": 32,
+        "NP_sync": 7,
+        "P": 6,
+        "T": 6,
+        "U": 7
+      }
     },
     "HRB335": {
       "E_GPa": 210.0,
       "TS_MPa": 520.0,
       "YS_MPa": 355.0,
       "counts": {
-        "NP": 13,
-        "T": 5,
+        "NP": 12,
+        "T": 6,
         "U": 5
       },
       "crystal_class": "BCC_structural_steel",
-      "n_np_async": 4,
-      "n_np_sync": 9,
-      "nu": 0.3
+      "nu": 0.3,
+      "partition": "holdout",
+      "program_counts": {
+        "NP_async": 4,
+        "NP_sync": 8,
+        "T": 6,
+        "U": 5
+      }
     },
     "PA38": {
       "E_GPa": 68.3,
       "TS_MPa": 229.1,
       "YS_MPa": 191.5,
       "counts": {
-        "NP": 41,
+        "NP": 34,
         "P": 7,
         "T": 7,
         "U": 8
       },
       "crystal_class": "FCC_aluminum",
-      "n_np_async": 34,
-      "n_np_sync": 7,
-      "nu": 0.35
+      "nu": 0.35,
+      "partition": "dev",
+      "program_counts": {
+        "NP_async": 27,
+        "NP_sync": 7,
+        "P": 7,
+        "T": 7,
+        "U": 8
+      }
     },
     "S45C": {
       "E_GPa": 186.0,
       "TS_MPa": 770.0,
       "YS_MPa": 496.0,
       "counts": {
-        "NP": 14,
-        "P": 6,
-        "T": 12,
-        "U": 9
+        "NP": 13,
+        "P": 5,
+        "T": 7,
+        "U": 6
       },
       "crystal_class": "BCC_carbon_steel",
-      "n_np_async": 5,
-      "n_np_sync": 9,
-      "nu": 0.28
+      "nu": 0.28,
+      "partition": "dev",
+      "program_counts": {
+        "NP_block_va": 7,
+        "NP_sync": 6,
+        "P": 5,
+        "T": 7,
+        "U": 6
+      }
     },
     "S460N": {
       "E_GPa": 208.5,
       "TS_MPa": 643.0,
       "YS_MPa": 500.0,
       "counts": {
-        "NP": 22,
+        "NP": 20,
         "P": 8,
-        "T": 6,
+        "T": 3,
         "U": 3
       },
       "crystal_class": "BCC_structural_steel",
-      "n_np_async": 5,
-      "n_np_sync": 17,
-      "nu": 0.3
+      "nu": 0.3,
+      "partition": "dev",
+      "program_counts": {
+        "NP_async": 5,
+        "NP_sync": 15,
+        "P": 8,
+        "T": 3,
+        "U": 3
+      }
     },
     "TC4": {
       "E_GPa": 108.4,
@@ -190,9 +256,14 @@
         "U": 11
       },
       "crystal_class": "HCP_BCC_titanium",
-      "n_np_async": 0,
-      "n_np_sync": 12,
-      "nu": 0.25
+      "nu": 0.25,
+      "partition": "holdout",
+      "program_counts": {
+        "NP_sync": 12,
+        "P": 6,
+        "T": 9,
+        "U": 11
+      }
     },
     "X5CrNi": {
       "E_GPa": 200.8,
@@ -205,36 +276,118 @@
         "U": 7
       },
       "crystal_class": "FCC_austenitic_steel",
-      "n_np_async": 35,
-      "n_np_sync": 7,
-      "nu": 0.29
+      "nu": 0.29,
+      "partition": "dev",
+      "program_counts": {
+        "NP_async": 35,
+        "NP_sync": 7,
+        "P": 7,
+        "T": 7,
+        "U": 7
+      }
     },
     "q235b": {
       "E_GPa": 206.0,
       "TS_MPa": 412.0,
       "YS_MPa": 235.0,
       "counts": {
-        "NP": 21,
+        "NP": 20,
         "P": 5,
         "T": 6,
         "U": 6
       },
       "crystal_class": "BCC_structural_steel",
-      "n_np_async": 0,
-      "n_np_sync": 21,
-      "nu": 0.304
+      "nu": 0.304,
+      "partition": "dev",
+      "program_counts": {
+        "NP_sync": 20,
+        "P": 5,
+        "T": 6,
+        "U": 6
+      }
     }
   },
-  "bundle_file": "multiaxial_np_v1.json.gz",
-  "bundle_sha256": "37e68757bdc8e7da42416e3139d5a245d58a5151b9a1c7dc7582a8b70002f841",
+  "bundles": {
+    "independent_holdout_inputs": {
+      "alloys": [
+        "1045HR",
+        "AISI 316L",
+        "AZ31B",
+        "CuZn37",
+        "E355",
+        "HRB335",
+        "TC4"
+      ],
+      "contains_test_labels": false,
+      "file": "mfx_holdout_inputs_v2.json.gz",
+      "n_cal": 94,
+      "n_test": 152,
+      "sha256": "91f03172089c1b6ff4c78b0ea1d0f68f6ada107befaab8c049224475cd007eba"
+    },
+    "private_holdout_labels": {
+      "file": "mfx_holdout_labels_v2.json.gz (NOT committed to public repo)",
+      "program_totals": {
+        "NP_async": 45,
+        "NP_sync": 62,
+        "P": 45
+      },
+      "sha256_commitment": "c1ff6b4bca873783444ea7261842db7563f47333c62feff37d42b01d018915e3",
+      "split_totals": {
+        "NP": 107,
+        "P": 45
+      }
+    },
+    "public_dev": {
+      "alloys": [
+        "45mild",
+        "AZ61A",
+        "E235",
+        "PA38",
+        "S45C",
+        "S460N",
+        "X5CrNi",
+        "q235b"
+      ],
+      "file": "mfx_dev_v2.json.gz",
+      "n_specimens": 343,
+      "program_totals": {
+        "NP_async": 94,
+        "NP_block_va": 7,
+        "NP_sync": 85,
+        "P": 53,
+        "T": 52,
+        "U": 52
+      },
+      "sha256": "c10388e2a274d1c226fcc8e30404d42507112981ada55b68ce6dc1ab4f1fab8d",
+      "split_totals": {
+        "NP": 186,
+        "P": 53,
+        "T": 52,
+        "U": 52
+      }
+    }
+  },
+  "common_physical_life_unit": "N_b (complete repetitions of the supplied 241-point periodic loading block to failure)",
   "excluded_alloys": {
     "1Cr18Ni9T": {
       "n_specimens": 14,
-      "reason": "Shear-strain unit inconsistency: pure-torsion/uniaxial amplitude ratio at Nf=10^4 is 1.234 (vs [1.515, 2.996] for all other 15 alloys) and NP filenames encode equivalent strain with 1/sqrt(2) scaling."
+      "reason": "Shear-strain unit inconsistency: pure-torsion/uniaxial amplitude ratio at N_b=10^4 is 1.234 (vs [1.515, 2.996] for all 15 kept alloys) and NP filenames encode equivalent strain with 1/sqrt(2) scaling."
     }
   },
   "excluded_files": {
-    "AZ31B-1-0.0045.csv": "10x decimal typo: CSV eps_a=0.04500 vs filename 0.0045 (log10 Nf=4.055)",
+    "AZ31B-1-0.0045.csv": "10x decimal typo: CSV eps_a=0.04500 vs filename 0.0045 (log10 Nf=4.055).",
+    "CuZn37-NPR-0.003-0.0001.csv": "Shear amplitude typo: CSV gam_a=0.00010 (nearly uniaxial) under NPR label.",
+    "CuZn37-NPR-0.0057-0.0098.csv": "Phase encoding error: filename NPR (2Nf=974) encoded as in-phase proportional (corr=+1.000).",
+    "CuZn37-NPR-0.0067-0.0111.csv": "Amplitude mismatch: CSV has eps_a=0.0057, gam_a=0.0098 vs filename 0.0067-0.0111.",
+    "CuZn37-NPR2-0.0028-0.0047.csv": "Frequency-ratio encoding swap: upstream CSV encodes k_eps=2, k_gam=1 (duplicating NPR1) instead of k_eps=1, k_gam=2 as in CuZn37-NPR2-0.0023-0.0040.csv.",
+    "CuZn37-NPR2-0.0030-0.0047.csv": "Frequency-ratio encoding swap: upstream CSV encodes k_eps=2, k_gam=1 (duplicating NPR1) instead of k_eps=1, k_gam=2 as in CuZn37-NPR2-0.0023-0.0040.csv.",
+    "CuZn37-NPR2-0.0030-0.00542.csv": "Frequency-ratio encoding swap: upstream CSV encodes k_eps=2, k_gam=1 (duplicating NPR1) instead of k_eps=1, k_gam=2 as in CuZn37-NPR2-0.0023-0.0040.csv.",
+    "CuZn37-NPR2-0.0031-0.0054.csv": "Frequency-ratio encoding swap: upstream CSV encodes k_eps=2, k_gam=1 (duplicating NPR1) instead of k_eps=1, k_gam=2 as in CuZn37-NPR2-0.0023-0.0040.csv.",
+    "CuZn37-NPR2-0.0034-0.0061.csv": "Frequency-ratio encoding swap: upstream CSV encodes k_eps=2, k_gam=1 (duplicating NPR1) instead of k_eps=1, k_gam=2 as in CuZn37-NPR2-0.0023-0.0040.csv.",
+    "CuZn37-NPR2-0.0035-0.0061.csv": "Frequency-ratio encoding swap: upstream CSV encodes k_eps=2, k_gam=1 (duplicating NPR1) instead of k_eps=1, k_gam=2 as in CuZn37-NPR2-0.0023-0.0040.csv.",
+    "CuZn37-NPR2-0.0038-0.0067.csv": "Frequency-ratio encoding swap: upstream CSV encodes k_eps=2, k_gam=1 (duplicating NPR1) instead of k_eps=1, k_gam=2 as in CuZn37-NPR2-0.0023-0.0040.csv.",
+    "CuZn37-NPR2-0.0038-0.0068.csv": "Frequency-ratio encoding swap: upstream CSV encodes k_eps=2, k_gam=1 (duplicating NPR1) instead of k_eps=1, k_gam=2 as in CuZn37-NPR2-0.0023-0.0040.csv.",
+    "CuZn37-NPR2-0.0046-0.0083.csv": "Frequency-ratio encoding swap: upstream CSV encodes k_eps=2, k_gam=1 (duplicating NPR1) instead of k_eps=1, k_gam=2 as in CuZn37-NPR2-0.0023-0.0040.csv.",
     "CuZn37-NPR3-0.0030-0.0050.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
     "CuZn37-NPR3-0.0039-0.0069.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
     "CuZn37-NPR3-0.0049-0.0083.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
@@ -254,20 +407,189 @@
     "CuZn37-NPR4-0.0041-0.0073.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
     "CuZn37-NPR4-0.0042-0.0073.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
     "CuZn37-NPR4-0.0049-0.0086.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
-    "E355-0-0.0104.csv": "10x decimal typo: CSV gam_a=0.00104 vs filename 0.0104 (log10 Nf=3.688)",
-    "PA38-T6-ASN2a-0.0019-0.0933.csv": "28x decimal typo: CSV gam_a=0.09330 with log10 Nf=5.233"
+    "E235-2-1-0-0.0016-0.0028.csv": "Swapped axial/shear amplitudes: CSV has eps_a=0.0028, gam_a=0.0016 vs filename 0.0016-0.0028.",
+    "E355-0-0.0104.csv": "10x decimal typo: CSV gam_a=0.00104 vs filename 0.0104 (log10 Nf=3.688).",
+    "PA38-T6-ASN2a-0.0019-0.0933.csv": "28x decimal typo: CSV gam_a=0.09330 with log10 Nf=5.233.",
+    "PA38-T6-ASN5-0.0014-0.0025.csv": "Frequency-program mismatch & ambiguous channel target: upstream CSV encodes k_eps=7, k_gam=10 (f_gam/f_eps=10/7) vs published Pejkowski & Skibicki (2019) ASN5 (f_gam/f_eps=0.70, k_eps=10, k_gam=7).",
+    "PA38-T6-ASN5-0.0018-0.0031.csv": "Frequency-program mismatch & ambiguous channel target: upstream CSV encodes k_eps=7, k_gam=10 (f_gam/f_eps=10/7) vs published Pejkowski & Skibicki (2019) ASN5 (f_gam/f_eps=0.70, k_eps=10, k_gam=7).",
+    "PA38-T6-ASN5-0.0021-0.0037.csv": "Frequency-program mismatch & ambiguous channel target: upstream CSV encodes k_eps=7, k_gam=10 (f_gam/f_eps=10/7) vs published Pejkowski & Skibicki (2019) ASN5 (f_gam/f_eps=0.70, k_eps=10, k_gam=7).",
+    "PA38-T6-ASN5-0.0028-0.0049.csv": "Frequency-program mismatch & ambiguous channel target: upstream CSV encodes k_eps=7, k_gam=10 (f_gam/f_eps=10/7) vs published Pejkowski & Skibicki (2019) ASN5 (f_gam/f_eps=0.70, k_eps=10, k_gam=7).",
+    "PA38-T6-ASN5-0.0032-0.0055.csv": "Frequency-program mismatch & ambiguous channel target: upstream CSV encodes k_eps=7, k_gam=10 (f_gam/f_eps=10/7) vs published Pejkowski & Skibicki (2019) ASN5 (f_gam/f_eps=0.70, k_eps=10, k_gam=7).",
+    "PA38-T6-ASN5-0.0036-0.0061.csv": "Frequency-program mismatch & ambiguous channel target: upstream CSV encodes k_eps=7, k_gam=10 (f_gam/f_eps=10/7) vs published Pejkowski & Skibicki (2019) ASN5 (f_gam/f_eps=0.70, k_eps=10, k_gam=7).",
+    "PA38-T6-ASN5-0.0043-0.0074.csv": "Frequency-program mismatch & ambiguous channel target: upstream CSV encodes k_eps=7, k_gam=10 (f_gam/f_eps=10/7) vs published Pejkowski & Skibicki (2019) ASN5 (f_gam/f_eps=0.70, k_eps=10, k_gam=7).",
+    "S45C-AAT03.csv": "Fails joint closure: gam[0]=0.0, gam[240]=-0.0045 (missing closing return leg).",
+    "S45C-AVAR02.csv": "Variable-amplitude multi-cycle uniaxial block (excluded from constant-amplitude U calibration).",
+    "S45C-AVAR04.csv": "Variable-amplitude multi-cycle uniaxial block (excluded from constant-amplitude U calibration).",
+    "S45C-AVAR06.csv": "Variable-amplitude multi-cycle uniaxial block (excluded from constant-amplitude U calibration).",
+    "S45C-PVAR02.csv": "Variable-amplitude proportional block (excluded from constant-amplitude P control).",
+    "S45C-TVAR02.csv": "Variable-amplitude multi-cycle torsion block (excluded from constant-amplitude T calibration).",
+    "S45C-TVAR03.csv": "Variable-amplitude multi-cycle torsion block (excluded from constant-amplitude T calibration).",
+    "S45C-TVAR04.csv": "Variable-amplitude multi-cycle torsion block (excluded from constant-amplitude T calibration).",
+    "S45C-TVAR05.csv": "Variable-amplitude multi-cycle torsion block (excluded from constant-amplitude T calibration).",
+    "S45C-TVAR07.csv": "Variable-amplitude multi-cycle torsion block (excluded from constant-amplitude T calibration).",
+    "S460N-g-0.00173-0.003.csv": "Fails joint closure: discontinuous jump gam[120->121]=0->0.0029 and gam[240]=+0.003 != 0.",
+    "S460N-g-0.0026-0.0045.csv": "Fails joint closure: discontinuous jump gam[120->121]=0->0.00435 and gam[240]=+0.0045 != 0.",
+    "S460N-m-0.0025.csv": "Static axial preload eps_m=+0.00231 (Jiang et al. 2007 Path m; not zero-mean pure torsion T).",
+    "S460N-m-0.003.csv": "Static axial preload eps_m=+0.00231 (Jiang et al. 2007 Path m; not zero-mean pure torsion T).",
+    "S460N-m-0.004.csv": "Static axial preload eps_m=+0.00231 (Jiang et al. 2007 Path m; not zero-mean pure torsion T).",
+    "q235b-0.00230-00398.csv": "Shear amplitude typo: CSV has gam_a=0.00230 vs filename 0.00398 (=0.00230*sqrt(3))."
   },
-  "excluded_files_count": 22,
-  "n_alloys": 15,
-  "n_specimens": 625,
-  "np_async_total": 161,
-  "np_sync_total": 156,
-  "schema_version": "multiaxial-np-v1",
-  "split_totals": {
-    "NP": 317,
-    "P": 100,
-    "T": 105,
-    "U": 103
+  "excluded_files_count": 58,
+  "repaired_files": {
+    "45mild-0.008-0.00693-11.csv": {
+      "issue": "Upstream gam column was shifted forward by 1 sample (matching -0.00693*cos(2*pi*(k+1)/240) to 5.0e-11 for k=0..239 with duplicated tail gam[239]=gam[240]=-0.00693, failing joint closure by 2.37e-6).",
+      "reassigned_split": "unchanged (NP_sync).",
+      "repaired_waveform": "gamma_xy(t_k)=-0.00693*cos(2*pi*k/240), k=0..240 (aligned with eps_xx=0.008*sin(2*pi*k/240), exact closure 0.0).",
+      "upstream_csv_sha256": "b3278699052581365003c5c559b2793080b06c4048bfc7269f3ce4356178924d"
+    },
+    "HRB335-0.00693.csv": {
+      "issue": "Upstream CSV was a bit-for-bit duplicate of 90-deg circular HRB335-90-0.004-00693.csv (max|deps|=0, max|dgam|=0), while its target life N_f=3327 cycles matches the published pure-torsion test (eps_a=0, gam_a=0.00693, replicates 3112/2170/4700, mean 3327 cycles; Table 3 & Eq. (1) of Huang, Qin & Liang 2026, Buildings 16(3), 671 / Gang 2015).",
+      "reassigned_split": "NP -> T (pure-torsion calibration; HRB335 T count 5 -> 6, R^2=0.9863).",
+      "repaired_waveform": "eps_xx(t_k)=0, gamma_xy(t_k)=0.00693*sin(2*pi*k/240), k=0..240 (exact closure 0.0).",
+      "upstream_csv_sha256": "5ab2659c15ae84c08e0b9429a04a2059b7a2b8457418066d8a4ea23ae2277ba1"
+    }
+  },
+  "repaired_files_count": 2,
+  "sampling_grid_spec": "241 paired samples on uniform normalized block phase t_k/T = k/240, k=0..240, jointly closed",
+  "schema_version": "multiaxial-np-v2",
+  "source_provenance": {
+    "1045HR": {
+      "citation": "Fatemi, A., & Socie, D. F. (1988). FFEMS, 11(3), 149-165. DOI: 10.1111/j.1460-2695.1988.tb01169.x",
+      "conversion_to_Nb": "N_b = 10**log10_nf / 1.0 (verified against published Coffin-Manson curve and Table 2)",
+      "failure_criterion": "10% load drop / 1 mm surface crack (tubular specimens, strain-controlled)",
+      "runouts": "0 runouts (all 28 specimens failed; max N_b=1,391,710 is a verified failure)",
+      "upstream_life_unit": "cycles N_f (single-cycle 1:1 paths -> N_b = N_f)",
+      "waveform_grid": "241 paired samples on uniform normalized period t_k/T = k/240 (sinusoidal); col1=eps_xx, col2=gamma_xy=2*eps_xy"
+    },
+    "45mild": {
+      "citation": "Shang, D., & Wang, D. (2007). Multiaxial Fatigue Strength (in Chinese). Science Press.",
+      "conversion_to_Nb": "N_b = 10**log10_nf / 1.0",
+      "failure_criterion": "Macro-crack / load-drop LCF failure criterion (tubular normalized 45# steel, N_b in [278, 3881])",
+      "runouts": "0 runouts (all 21 specimens failed in LCF regime)",
+      "upstream_life_unit": "cycles N_f (single-cycle 1:1 paths -> N_b = N_f)",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (sinusoidal; 45mild-0.008-0.00693-11 repaired for 1-sample phase shift)"
+    },
+    "AISI 316L": {
+      "citation": "Feng, E. S., Wang, X. G., & Jiang, C. (2019). Int. J. Fatigue, 122, 1-8. DOI: 10.1016/j.ijfatigue.2018.12.025",
+      "conversion_to_Nb": "N_b = 10**log10_nf / 1.0 (verified against published Path A-E lives: 5910, 85850, 13559, 6546, 2415 cycles)",
+      "failure_criterion": "5% drop in stabilized axial/torsional stress amplitude (tubular specimens, 0.1 Hz)",
+      "runouts": "0 runouts (all 25 specimens failed; max N_b=85,850)",
+      "upstream_life_unit": "cycles N_f (single-cycle 1:1 paths -> N_b = N_f)",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (triangular/piecewise-linear); col1=eps_xx, col2=gamma_xy"
+    },
+    "AZ31B": {
+      "citation": "Xiong, Y., Yu, Q., & Jiang, Y. (2012). Mater. Sci. Eng. A, 546, 119-128. DOI: 10.1016/j.msea.2012.03.039",
+      "conversion_to_Nb": "N_b = 10**log10_nf / 1.0",
+      "failure_criterion": "5% load drop relative to stabilized cyclic response (thin-walled extruded tubular specimens)",
+      "runouts": "0 runouts (all 36 kept specimens failed; max N_b=556,020)",
+      "upstream_life_unit": "cycles N_f (single-cycle 1:1 paths -> N_b = N_f)",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (sinusoidal); col1=eps_xx, col2=gamma_xy"
+    },
+    "AZ61A": {
+      "citation": "Yu, Q., Zhang, J., Jiang, Y., & Li, Q. (2011). Int. J. Fatigue, 33(3), 437-447. DOI: 10.1016/j.ijfatigue.2010.09.020",
+      "conversion_to_Nb": "N_b = 10**log10_nf / 1.0",
+      "failure_criterion": "5% load drop relative to stabilized cyclic response (thin-walled extruded tubular specimens)",
+      "runouts": "0 runouts (all 47 specimens failed; max N_b=641,840)",
+      "upstream_life_unit": "cycles N_f (single-cycle 1:1 paths -> N_b = N_f)",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (sinusoidal); col1=eps_xx, col2=gamma_xy"
+    },
+    "CuZn37": {
+      "citation": "Skibicki, D., & Pejkowski, L. (2017). Int. J. Fatigue, 102, 18-36. DOI: 10.1016/j.ijfatigue.2017.04.011; Karolczuk, Skibicki & Pejkowski (2022), Materials 15, 7797 (PMC9659309).",
+      "conversion_to_Nb": "N_b = 10**log10_nf / 2.0 (min(k_eps, k_gam)=1 for all kept CuZn37 paths: TC, TOR, PRO, NPR, NPR1 2:1, NPR2 1:2)",
+      "failure_criterion": "10% drop in axial force or torque (ASTM E2207-02, tubular specimens, 0.25 Hz)",
+      "runouts": "0 runouts (all 38 kept specimens failed; max N_b=81,006)",
+      "upstream_life_unit": "reversals 2*N_exp of lower-frequency channel (verified verbatim from PMC9659309: 2*N_exp in [383, 191000])",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (sinusoidal); col1=eps_xx, col2=gamma_xy"
+    },
+    "E235": {
+      "citation": "Pejkowski, L., & Skibicki, D. (2019). Int. J. Fatigue, 128, 105202. DOI: 10.1016/j.ijfatigue.2019.105202",
+      "conversion_to_Nb": "N_b = (10**log10_nf) / (2 * min(k_eps, k_gam)): /2 for TC/TOR/IP/90/1-4/2-1/4-1; /4 for 6-4 (k_eps=3, k_gam=2)",
+      "failure_criterion": "5% (or greater) drop in axial load or torque relative to midlife value",
+      "runouts": "0 runouts (all 54 kept specimens failed; max N_b=39,919)",
+      "upstream_life_unit": "reversals 2*N'_f = 2*min(N_a, N_t) of lower-frequency channel",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (sinusoidal); col1=eps_xx, col2=gamma_xy"
+    },
+    "E355": {
+      "citation": "Pejkowski, L., & Skibicki, D. (2019). Int. J. Fatigue, 128, 105202; verified row-by-row vs Table 5 of Scorza (2023), Metals 13(3), 636.",
+      "conversion_to_Nb": "N_b = (10**log10_nf) / (2 * min(k_eps, k_gam)): /2 for TC/TOR/IP/90/2-1/2-8/8-2/2-12; /14 for 20-14 (k_eps=10, k_gam=7)",
+      "failure_criterion": "5% (or greater) drop in axial load or torque relative to midlife value",
+      "runouts": "0 runouts (all 58 kept specimens failed; max N_b=79,399)",
+      "upstream_life_unit": "reversals 2*N'_f = 2*min(N_a, N_t) (exact factor 2.0000 vs Table 5 cycles across all paths)",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (sinusoidal); col1=eps_xx, col2=gamma_xy"
+    },
+    "HRB335": {
+      "citation": "Gang, Z. (2015). Master's thesis, Guangxi University; constant-amplitude table published verbatim in Huang, Qin & Liang (2026), Buildings 16(3), 671, Table 3 (DOI: 10.3390/buildings16030671).",
+      "conversion_to_Nb": "N_b = 10**log10_nf / 1.0",
+      "failure_criterion": "Macro-crack / load-drop failure on MTS809-250KN at 1 Hz (tubular specimens, R=-1)",
+      "runouts": "0 runouts (all 23 specimens failed; max N_b=47,458)",
+      "upstream_life_unit": "cycles / blocks N_f = N_b (verified verbatim against Table 3: mean of 2-3 replicates, e.g. T 0.00693 -> 3327 cycles; LX 2:1 butterfly N_b=N_slow)",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240; HRB335-0.00693 reconciled to pure-torsion sine per Eq. (1) of Huang et al. (2026)"
+    },
+    "PA38": {
+      "citation": "Pejkowski, L., & Skibicki, D. (2019). Int. J. Fatigue, 128, 105202. DOI: 10.1016/j.ijfatigue.2019.105202",
+      "conversion_to_Nb": "/2 for TC/TOR/IP/OP/ASN1(2:1)/ASN3a(5:1); /8 for ASN2a(1:4); /16 for ASN4c(1:8). ASN5 (7 files) excluded due to upstream 7:10 vs published 10:7 frequency inversion.",
+      "failure_criterion": "5% (or greater) drop in axial load or torque relative to midlife value",
+      "runouts": "0 runouts (all 56 kept specimens failed; max N_b=46,051)",
+      "upstream_life_unit": "reversals 2*N'_f for TC/TOR/IP/OP/ASN1/ASN3a; reversals 2*N_t (exact 4x / 8x multiples of 2*N_a, gcd=4 and gcd=8) for ASN2a (1:4) and ASN4c (1:8)",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (sinusoidal); col1=eps_xx, col2=gamma_xy"
+    },
+    "S45C": {
+      "citation": "Kim, K. S., Park, J. C., & Lee, J. W. (1999). J. Eng. Mater. Technol., 121(3), 286-293. DOI: 10.1115/1.2812377",
+      "conversion_to_Nb": "N_b = 10**log10_nf / 1.0 (AVAR/TVAR/PVAR02 excluded from CA U/T/P splits; AAT03 excluded for non-closure)",
+      "failure_criterion": "Macro-crack / load-drop failure on MTS axial-torsional frame (0.5-1 Hz, tubular specimens)",
+      "runouts": "0 runouts (all 31 kept specimens failed; max N_b=886,700)",
+      "upstream_life_unit": "cycles N_f (=N_b) for CA paths (AC, TC, CPRO, COP, B) and blocks N_b for VA/alternating blocks (AAT01-02, AP01-02, PVAR01, R01-02)",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (piecewise-linear triangular / block); col1=eps_xx, col2=gamma_xy"
+    },
+    "S460N": {
+      "citation": "Jiang, Y., Hertel, O., & Vormwald, M. (2007). Int. J. Fatigue, 29(8), 1490-1502. DOI: 10.1016/j.ijfatigue.2006.10.028",
+      "conversion_to_Nb": "N_b = 10**log10_nf / 1.0 (Paths m static-preload excluded from pure-T; Path g excluded for non-closure)",
+      "failure_criterion": "Technical crack initiation (~1 mm surface crack length on polished tubular specimens, 2 Hz)",
+      "runouts": "0 runouts (all 34 kept specimens failed; max N_b=574,600)",
+      "upstream_life_unit": "cycles / blocks N_b (1 block = 1 cycle for paths a-f, ten, tor; 1 slow cycle + 2 fast cycles for paths h 2:1 and i 1:2)",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (sinusoidal & piecewise-linear); col1=eps_xx, col2=gamma_xy"
+    },
+    "TC4": {
+      "citation": "Wu, Z. R., Hu, X. T., & Song, Y. D. (2014). Int. J. Fatigue, 59, 170-175. DOI: 10.1016/j.ijfatigue.2013.09.001",
+      "conversion_to_Nb": "N_b = 10**log10_nf / 1.0",
+      "failure_criterion": "Load-drop / macro-crack failure on MTS 809 at 0.5-1.0 Hz (heat-treated tubular specimens)",
+      "runouts": "0 runouts (all 38 specimens failed; max N_b=69,269)",
+      "upstream_life_unit": "cycles N_f (single-cycle 1:1 paths -> N_b = N_f; verified: 60048, 69269, 47195, 20953 cycles)",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (sinusoidal); col1=eps_xx, col2=gamma_xy"
+    },
+    "X5CrNi": {
+      "citation": "Pejkowski, L., & Skibicki, D. (2019). Int. J. Fatigue, 128, 105202; verified row-by-row vs Table 4 of Scorza (2023), Metals 13(3), 636.",
+      "conversion_to_Nb": "/2 for TC/TOR/IP/90/2-1/1-4/10-2/2-12; /20 for 20-14 (k_eps=10, k_gam=7)",
+      "failure_criterion": "5% (or greater) drop in axial load or torque relative to midlife value",
+      "runouts": "0 runouts (all 63 specimens failed; max N_b=50,395)",
+      "upstream_life_unit": "reversals 2*N'_f = 2*min(N_a, N_t) for TC/TOR/IP/90/2-1/1-4/10-2/2-12; reversals 2*N_a (= 20*N_b) for 20-14 (verified to 4 sig. figs. vs Table 4)",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (sinusoidal); col1=eps_xx, col2=gamma_xy"
+    },
+    "q235b": {
+      "citation": "Zhang, X. (2013). Research on multiaxial low-cycle fatigue and life evaluation for Q235 steel. Master's thesis, Guangxi University.",
+      "conversion_to_Nb": "N_b = 10**log10_nf / 1.0",
+      "failure_criterion": "Macro-crack / load-drop failure on MTS809-250KN at 1 Hz (tubular specimens)",
+      "runouts": "0 runouts (all 37 kept specimens failed; max N_b=40,914)",
+      "upstream_life_unit": "cycles N_f (single-cycle 1:1 paths -> N_b = N_f)",
+      "waveform_grid": "241 paired samples on uniform t_k/T = k/240 (sinusoidal & triangular L45/L90); col1=eps_xx, col2=gamma_xy"
+    }
+  },
+  "strain_units_spec": "eps_xx dimensionless (m/m); gamma_xy = 2*eps_xy engineering shear strain (rad)",
+  "total_alloys": 15,
+  "total_program_counts": {
+    "NP_async": 139,
+    "NP_block_va": 7,
+    "NP_sync": 147,
+    "P": 98,
+    "T": 98,
+    "U": 100
+  },
+  "total_specimens": 589,
+  "total_split_counts": {
+    "NP": 293,
+    "P": 98,
+    "T": 98,
+    "U": 100
   },
   "upstream_doi": "10.24435/materialscloud:ad-xk",
   "upstream_license": "CC-BY-4.0",
