@@ -1,0 +1,276 @@
+{
+  "alloys_summary": {
+    "1045HR": {
+      "E_GPa": 205.0,
+      "TS_MPa": 652.0,
+      "YS_MPa": 382.0,
+      "counts": {
+        "NP": 8,
+        "P": 11,
+        "T": 4,
+        "U": 5
+      },
+      "crystal_class": "BCC_carbon_steel",
+      "n_np_async": 0,
+      "n_np_sync": 8,
+      "nu": 0.29
+    },
+    "45mild": {
+      "E_GPa": 206.0,
+      "TS_MPa": 610.0,
+      "YS_MPa": 370.0,
+      "counts": {
+        "NP": 14,
+        "P": 2,
+        "T": 2,
+        "U": 3
+      },
+      "crystal_class": "BCC_carbon_steel",
+      "n_np_async": 0,
+      "n_np_sync": 14,
+      "nu": 0.3
+    },
+    "AISI 316L": {
+      "E_GPa": 193.0,
+      "TS_MPa": 610.0,
+      "YS_MPa": 272.0,
+      "counts": {
+        "NP": 10,
+        "P": 5,
+        "T": 5,
+        "U": 5
+      },
+      "crystal_class": "FCC_austenitic_steel",
+      "n_np_async": 0,
+      "n_np_sync": 10,
+      "nu": 0.3
+    },
+    "AZ31B": {
+      "E_GPa": 44.8,
+      "TS_MPa": 298.0,
+      "YS_MPa": 244.0,
+      "counts": {
+        "NP": 10,
+        "P": 8,
+        "T": 9,
+        "U": 9
+      },
+      "crystal_class": "HCP_magnesium",
+      "n_np_async": 0,
+      "n_np_sync": 10,
+      "nu": 0.325443787
+    },
+    "AZ61A": {
+      "E_GPa": 43.3,
+      "TS_MPa": 279.0,
+      "YS_MPa": 192.0,
+      "counts": {
+        "NP": 9,
+        "P": 13,
+        "T": 13,
+        "U": 12
+      },
+      "crystal_class": "HCP_magnesium",
+      "n_np_async": 0,
+      "n_np_sync": 9,
+      "nu": 0.320121951
+    },
+    "CuZn37": {
+      "E_GPa": 132.0,
+      "TS_MPa": 366.0,
+      "YS_MPa": 138.0,
+      "counts": {
+        "NP": 27,
+        "P": 10,
+        "T": 7,
+        "U": 6
+      },
+      "crystal_class": "FCC_brass",
+      "n_np_async": 18,
+      "n_np_sync": 9,
+      "nu": 0.33
+    },
+    "E235": {
+      "E_GPa": 196.4,
+      "TS_MPa": 375.4,
+      "YS_MPa": 247.8,
+      "counts": {
+        "NP": 35,
+        "P": 6,
+        "T": 7,
+        "U": 7
+      },
+      "crystal_class": "BCC_structural_steel",
+      "n_np_async": 28,
+      "n_np_sync": 7,
+      "nu": 0.3
+    },
+    "E355": {
+      "E_GPa": 208.6,
+      "TS_MPa": 473.0,
+      "YS_MPa": 318.4,
+      "counts": {
+        "NP": 39,
+        "P": 6,
+        "T": 6,
+        "U": 7
+      },
+      "crystal_class": "BCC_structural_steel",
+      "n_np_async": 32,
+      "n_np_sync": 7,
+      "nu": 0.29
+    },
+    "HRB335": {
+      "E_GPa": 210.0,
+      "TS_MPa": 520.0,
+      "YS_MPa": 355.0,
+      "counts": {
+        "NP": 13,
+        "T": 5,
+        "U": 5
+      },
+      "crystal_class": "BCC_structural_steel",
+      "n_np_async": 4,
+      "n_np_sync": 9,
+      "nu": 0.3
+    },
+    "PA38": {
+      "E_GPa": 68.3,
+      "TS_MPa": 229.1,
+      "YS_MPa": 191.5,
+      "counts": {
+        "NP": 41,
+        "P": 7,
+        "T": 7,
+        "U": 8
+      },
+      "crystal_class": "FCC_aluminum",
+      "n_np_async": 34,
+      "n_np_sync": 7,
+      "nu": 0.35
+    },
+    "S45C": {
+      "E_GPa": 186.0,
+      "TS_MPa": 770.0,
+      "YS_MPa": 496.0,
+      "counts": {
+        "NP": 14,
+        "P": 6,
+        "T": 12,
+        "U": 9
+      },
+      "crystal_class": "BCC_carbon_steel",
+      "n_np_async": 5,
+      "n_np_sync": 9,
+      "nu": 0.28
+    },
+    "S460N": {
+      "E_GPa": 208.5,
+      "TS_MPa": 643.0,
+      "YS_MPa": 500.0,
+      "counts": {
+        "NP": 22,
+        "P": 8,
+        "T": 6,
+        "U": 3
+      },
+      "crystal_class": "BCC_structural_steel",
+      "n_np_async": 5,
+      "n_np_sync": 17,
+      "nu": 0.3
+    },
+    "TC4": {
+      "E_GPa": 108.4,
+      "TS_MPa": 1054.0,
+      "YS_MPa": 942.5,
+      "counts": {
+        "NP": 12,
+        "P": 6,
+        "T": 9,
+        "U": 11
+      },
+      "crystal_class": "HCP_BCC_titanium",
+      "n_np_async": 0,
+      "n_np_sync": 12,
+      "nu": 0.25
+    },
+    "X5CrNi": {
+      "E_GPa": 200.8,
+      "TS_MPa": 654.4,
+      "YS_MPa": 265.0,
+      "counts": {
+        "NP": 42,
+        "P": 7,
+        "T": 7,
+        "U": 7
+      },
+      "crystal_class": "FCC_austenitic_steel",
+      "n_np_async": 35,
+      "n_np_sync": 7,
+      "nu": 0.29
+    },
+    "q235b": {
+      "E_GPa": 206.0,
+      "TS_MPa": 412.0,
+      "YS_MPa": 235.0,
+      "counts": {
+        "NP": 21,
+        "P": 5,
+        "T": 6,
+        "U": 6
+      },
+      "crystal_class": "BCC_structural_steel",
+      "n_np_async": 0,
+      "n_np_sync": 21,
+      "nu": 0.304
+    }
+  },
+  "bundle_file": "multiaxial_np_v1.json.gz",
+  "bundle_sha256": "37e68757bdc8e7da42416e3139d5a245d58a5151b9a1c7dc7582a8b70002f841",
+  "excluded_alloys": {
+    "1Cr18Ni9T": {
+      "n_specimens": 14,
+      "reason": "Shear-strain unit inconsistency: pure-torsion/uniaxial amplitude ratio at Nf=10^4 is 1.234 (vs [1.515, 2.996] for all other 15 alloys) and NP filenames encode equivalent strain with 1/sqrt(2) scaling."
+    }
+  },
+  "excluded_files": {
+    "AZ31B-1-0.0045.csv": "10x decimal typo: CSV eps_a=0.04500 vs filename 0.0045 (log10 Nf=4.055)",
+    "CuZn37-NPR3-0.0030-0.0050.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR3-0.0039-0.0069.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR3-0.0049-0.0083.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR3-0.0050-0.0087.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR3-0.0057-0.0099.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR3-0.0059-0.0104.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR3-0.0064-0.0121.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR3-0.0071-0.0121.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR3-0.0081-0.0138.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR4-0.0021-0.0036.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR4-0.0027-0.0049.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR4-0.0028-0.0048.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR4-0.0031-0.0055.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR4-0.0034-0.0061.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR4-0.0035-0.0061.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR4-0.0037-0.0067.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR4-0.0041-0.0073.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR4-0.0042-0.0073.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "CuZn37-NPR4-0.0049-0.0086.csv": "pi/2 waveform scaling artifact: CSV strain amplitudes are exactly pi/2 (1.5708x) larger than nominal filename amplitudes.",
+    "E355-0-0.0104.csv": "10x decimal typo: CSV gam_a=0.00104 vs filename 0.0104 (log10 Nf=3.688)",
+    "PA38-T6-ASN2a-0.0019-0.0933.csv": "28x decimal typo: CSV gam_a=0.09330 with log10 Nf=5.233"
+  },
+  "excluded_files_count": 22,
+  "n_alloys": 15,
+  "n_specimens": 625,
+  "np_async_total": 161,
+  "np_sync_total": 156,
+  "schema_version": "multiaxial-np-v1",
+  "split_totals": {
+    "NP": 317,
+    "P": 100,
+    "T": 105,
+    "U": 103
+  },
+  "upstream_doi": "10.24435/materialscloud:ad-xk",
+  "upstream_license": "CC-BY-4.0",
+  "upstream_paper_doi": "10.1038/s41597-024-03862-4",
+  "upstream_zip_sha256": "f657869967484e112989d7875493b85f0ffef8711a4b4d539c6b0903857b2dc9"
+}
